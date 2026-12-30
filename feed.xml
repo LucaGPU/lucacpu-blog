@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <item>
+      <title>Linux Mobile - Luca's Website of Strange Oddities</title>
+      <link>https://lucacpu.gay/Projects/10-26-Linux-Mobile.html</link>
+      <description />
+      <guid>https://lucacpu.gay/Projects/10-26-Linux-Mobile.html</guid>
+      <pubDate>Wed, 11 Nov 2026 11:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Archangel V3 - Luca's Website of Strange Oddities</title>
+      <link>https://lucacpu.gay/Projects/12-26-ArchangelV3.html</link>
+      <description />
+      <guid>https://lucacpu.gay/Projects/12-26-ArchangelV3.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:39:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Misc Projects - Luca's Website of Strange Oddities</title>
+      <link>https://lucacpu.gay/Projects/Misc-Projects.html</link>
+      <description />
+      <guid>https://lucacpu.gay/Projects/Misc-Projects.html</guid>
+      <pubDate>Wed, 11 Nov 2026 11:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Music - Luca's Website of Strange Oddities</title>
+      <link>https://lucacpu.gay/Projects/Music.html</link>
+      <description />
+      <guid>https://lucacpu.gay/Projects/Music.html</guid>
+      <pubDate>Wed, 11 Nov 2026 11:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Servers and Networking - Luca's Website of Strange Oddities</title>
+      <link>https://lucacpu.gay/Projects/Servers-and-Networking.html</link>
+      <description />
+      <guid>https://lucacpu.gay/Projects/Servers-and-Networking.html</guid>
+      <pubDate>Wed, 11 Nov 2026 11:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wii Modding - Luca's Website of Strange Oddities</title>
+      <link>https://lucacpu.gay/Projects/Wii-Modding.html</link>
+      <description />
+      <guid>https://lucacpu.gay/Projects/Wii-Modding.html</guid>
+      <pubDate>Wed, 11 Nov 2026 11:15:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Matrix - Luca's Website of Strange Oddities</title>
+      <link>https://lucacpu.gay/Projects/11-26-matrix.html</link>
+      <description>Luca attempts to set up a matrix homeserver and details their findings</description>
+      <guid>https://lucacpu.gay/Projects/11-26-matrix.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:39:47 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

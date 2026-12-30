@@ -1,0 +1,13 @@
+on:
+  push:
+    branches: [main]
+jobs:
+  feed:
+    runs-on: docker   # match your runner's label
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: apt-get update && apt-get install -y python3-bs4
+      - run: python3 auto-rss.py
+      - run: cat feed.xml   # shows the result in the log
