@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archangel V3 - Luca's Website of Strange Oddities</title>
+    <link href="../style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+   <body class="general">
+    <h1>
+      <center>[You only have Oneshot, User]</center>
+    </h1>
+    <div class="navbar"> <!-- Class set to make it easier for me to link different parts of the site to the styles.css -->
+      <center>
+        <a href="https://lucacpu.gay">Home</a>
+        <a href="https://lucacpu.gay/Projects">Projects</a>
+        <a href="https://lucacpu.gay/Favourite-Sites">Favourite Sites</a>
+        <a href="https://lucacpu.gay/Fanpages">Fanpages</a>
+        <a href="https://lucacpu.gay/Food">Food</a>
+        <a href="https://lucacpu.gay/Socials">Socials</a>
+        <a href="https://archangel.gay">Archangel Network</a>
+      </center>
+    </div>
+    <div class="Projects-sidebar">
+      <p><a href="./Projects/12-26-ArchangelV3">December 2026 <br> The Archangel Rebrand</a></p>
+      <p><a href="./Projects/11-26-matrix.html">November 2026 <br> Matrix</a></p>
+      <p><a href="https://lucacpu.gay/Projects/Linux-Mobile">October 2026 Linux Mobile Endeavours</a></p>
+    </div>
+    <div class="centrebox1">
+      <h1>Archangel V3</h1>
+      <p>You may have seen my previous blog post where I hosted A Matrix homeserver on my Archangel network. Now, following this I had quite a big idea. What if I opened the network for registration?</p>
+      <p>This idea was really good... Until I realised the Archangel network uses a BBC logo as its primary form of branding... Yea that had to go. But I suck at art how can i get a new logo relatively quickly and NOT use a clanker?</p>
+      <p>One of my friends knows a logo artist named Noelle (you can find her credits on archangel.gay). I asked if she would be interested in designing a new Logo for the Archangel network and she said yes!</p>
+    </div>
+    <div class="centrebox2">
+      <h1>Website</h1>
+      <p>While she worked on that new Logo, I worked on the new Archangel Network website. The website had to look semi professional while also feeling a bit spacey. I came up with a two tone blue design with semi rounded corners with the font Jost as the main font.</p>
+      <p>I loved it! So i decided this design would be the main design for the whole network. Every service that I can theme will have this design.</p>
+      <p>The most painful part of the website was the privacy policy and terms of service. Now, I fucking suck at writing professional sounding documents. So I basically just used the ones at tchncs.de as a base (and credited them ofc).</p>
+      <p>With the website now complete, all i could do was wait for the logos to be done so I could implement them.</p>
+    </div>
+    <div class="centrebox2">
+      <h1>The New Logos</h1>
+      <p>My friend showed me a low quality mockup of the new logo design just after i finished the website and I loved it! The logo really reminded me of the old Nintendo Network Logo.</p>
+      <p>A few days later, I got a message saying that the logos were basically done! I had a look and was surprised to see that Noelle had made logos for each Archangel service that I host! </p>
+      <p>I immediately began to take the new logos and replace the old branding with the new ones. Thanks to my work using the V2 logos, I was able to basically just drag and drop the new logos in with little hassle.</p>
+    </div>
+    <div class="footer">
+      <p><center><a href="https://neocities.org"><img src="../Images/neocities.png"></a> <img src="../Images/bestvwmonitor.gif"> <img src="../Images/madeon_linux.gif"><a href="https://midifreak.online/tomodachi" class="no"> <img src="https://midifreak.online/aptbutton.gif"></a> <img src="../Images/nocookie.gif"> <img src="../Images/vsc.gif"> <img src="../Images/queercodedthis.png"> </center></p>
+    </div>
+  </body>
+</html>`

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix - Luca's Website of Strange Oddities</title>
+    <link href="../style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+   <body class="general">
+    <h1>
+      <center>[You only have Oneshot, User]</center>
+    </h1>
+    <div class="navbar"> <!-- Class set to make it easier for me to link different parts of the site to the styles.css -->
+      <center>
+        <a href="https://lucacpu.gay">Home</a>
+        <a href="https://lucacpu.gay/Projects">Projects</a>
+        <a href="https://lucacpu.gay/Favourite-Sites">Favourite Sites</a>
+        <a href="https://lucacpu.gay/Fanpages">Fanpages</a>
+        <a href="https://lucacpu.gay/Food">Food</a>
+        <a href="https://lucacpu.gay/Socials">Socials</a>
+        <a href="https://archangel.gay">Archangel Network</a>
+      </center>
+    </div>
+    <div class="Projects-sidebar">
+      <p><a href="./Projects/12-26-ArchangelV3">December 2026 <br> The Archangel Rebrand</a></p>
+      <p><a href="./Projects/11-26-matrix.html">November 2026 <br> Matrix</a></p>
+      <p><a href="https://lucacpu.gay/Projects/Linux-Mobile">October 2026 Linux Mobile Endeavours</a></p>
+    </div>
+    <div class="centrebox1">
+      <h1>My History with Matrix</h1>
+      <p>Since 2021, I have known of Matrix and have used it on and off. However my attempts at switching would cause actual hell on earth.</p>
+      <p>Unable to decrypt message, messages not sending, slow and buggy when in large rooms, buggy clients that would make me hate matrix and many many more issues.</p>
+      <p>I would have a look at Matrix again in 2025 when I decided to switch away from Discord. But it was NOT ready. The VCs were suuuper buggy, screen sharing did not work and Cinny (the client I wanted to use) lacked some more Discord-like features such as profile banners, bios and more. </p>
+      <p>So I decided to just go with Signal. And to be fair, Signal is good! I love how easy and simple it is to use and how it is a messaging app first and so they don’t push shit down your throat like discord.</p>
+      <p>Now, Signal has its own issues.. Screen share is limited at 5fps (I'm not fucking kidding btw) and would crash the client sometimes, Calling a GC meant ringing EVERYONE in the VC which was super inconvenient when me and a friend wanted to play Factorio and the rest don’t. </p>
+    </div>
+    <div class="centrebox2">
+      <h1>The Search for a Discord replacement</h1>
+      <p>My boyfriend had shown me some Discord replacements because he was tired of the new ads and nitro bullshit. And they were... not great. I cant remember the names of all of them but the ones I do remember are Fluxer and Stoat. </p>
+      <p>Fluxer is cool on paper right? Discord but open source and self hostable with federation support coming soon!... But its premium subscription is just nitro again. And I worry that federation may be restrictive. Not to mention I believe we should use and alter existing standards rather than making your own.. <a href="https://xkcd.com/927/">XKCD 927</a></p>
+      <p>Stoat is also FOSS but unlike Fluxer has no premium subscription!.. But it has less features and for some reason uses Google's Material You design language. Material You does NOT look good on desktop apps in my opinion and there are no ways to theme it that I could find. </p>
+      <p>So I had another look at Matrix. It turns out since I was gone, a new client had risen as the Discord-like client.</p>
+      <p><center>✨️ Sable ✨️</center></p>
+    </div>
+    <div class="centrebox2">
+      <h1>Sable: The Almost Stable Matrix Client</h1>
+      <p>Sable is a Discord-like matrix client that is designed to try and ease new users into the Matrix ecosystem. It is really fucking good. </p>
+      <p>The features i immediately noticed were:</p>
+        <li> - Status messages</li>
+        <li> - Biographies</li>
+        <li> - Pronoun support</li>
+        <li> - Profile banners</li>
+      <li>and more!</li>
+      <p>Now, After seeing all that I was impressed about how far Matrix had come. But none of that would be useful if I still couldn’t use VCs reliably. I joined a VC and.. It JUST worked! Even screen share worked! and so, I made Matrix my default community-centric Messaging platform</p>
+    </div>
+    <div class="centrebox2">
+      <h1>Self Hosting</h1>
+      <p>So, I may or may not have a sliiiiight obsession with self hosting different services. Knowing I could self host a Matrix instance and then host bridges on it. </p>
+      <p>I started to research self hosting Matrix. Now before I begin, I think its important to know what an MSC is. An MSC or Matrix Spec Change is a proposal to change the official matrix specification. </p>
+      <p>Why this matters is that some clients and server software support different MSCs usually based on the opinions of the developers. So, with that in mind, It was time to have a look for a good Matrix home server software.</p>
+      <p>The Main one is called Synapse and has the base Matrix Spec with maybe one or two experimental MSCs but thats about it, There is one written in Go called dendrite but that one hasnt had any major updated in ages, and the final one is Continuwuity (yes that is its fucking name).</p>
+      <p>Continuwuity is special because its a fork of a fork of an old homeserver called Conduit which became Conduwuit which then split into Tuwunel and Continuwuity.</p>
+      <p>Now what separates Continuwuity is the fact that some Sable developers also work on Continuwuity and implement experimental MSCs at roughly the same time. That and the fact that Continuwuity is lighter than Synapse. </p>
+    </div>
+    <div class="centrebox2">
+      <h1>Hardware</h1>
+      <p>With the software chosen, It was time to put it on Archangel. I installed the software, ran it and.. It crashed.</p>
+      <p>Turns out a dell optiplex is not powerful enough for a Matrix homeserver. So with no other options, I bought a VPS. And while I was at it I moved my reverse proxy to the VPS for increased stability in the case of a power cut.</p>
+      <p>I installed Continuwuity and was unsure if i wanted to host it on archangel.gay or lucacpu.gay. So i chose Lucacpu.gay while i tested it out. I made my account, learned what the fuck delegation was and why I needed it for my server and and tested it all out.</p>
+      <p>While testing it out, a friend of mine expressed interest in joining my homeserver. Now my MXID was @luca:lucacpu.gay. Not ideal for other users.. So i reset the database and switched domains to archangel.gay and gave it the codename Subwave. (yk after the doctor who subwave network)</p>
+    </div>
+     <div class="centrebox2">
+      <h1>Bridges</h1>
+      <p>Upon setting it up again, I began work on researching bridges. I found out about Mautrix, a collection of Matrix bots and bridges. I wanted to set up Discord, telegram and Whatsapp bridges so i could almost fully ditch those platforms and go all in on Matrix.</p>
+      <p>Setting them up was a pain and a half but my god was it worth it afterwards. The Discord bridge worked fine, Telegram, Whatsapp and later on Signal bridges all worked perfectly!</p>
+      <p>Now, Despite having a Signal bridge, I do not use it. This is mainly because for 1:1 and small group conversations, I prefer Signal due to its privacy.</p>
+      <p>So with all that set up, I was quite happy! And finished my migration to Matrix!</p>
+      <p>Until i started to get the itch to self host more federated platforms...</p>
+    </div>
+    <div class="footer">
+      <p><center><a href="https://neocities.org"><img src="../Images/neocities.png"></a> <img src="../Images/bestvwmonitor.gif"> <img src="../Images/madeon_linux.gif"><a href="https://midifreak.online/tomodachi" class="no"> <img src="https://midifreak.online/aptbutton.gif"></a> <img src="../Images/nocookie.gif"> <img src="../Images/vsc.gif"> <img src="../Images/queercodedthis.png"> </center></p>
+    </div>
+  </body>
+</html>`
